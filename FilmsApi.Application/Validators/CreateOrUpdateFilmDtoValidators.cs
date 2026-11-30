@@ -11,7 +11,7 @@ namespace FilmsApi.Application.Validators
         {
             RuleFor(x => x.Name).NotEmpty().MaximumLength(500);
             RuleFor(x => x.Time).GreaterThan(0).LessThanOrEqualTo(50000);
-            RuleFor(x => x.Star).GreaterThan((byte)0).GreaterThanOrEqualTo((byte)5);
+            RuleFor(x => x.Star).GreaterThan((byte)0).LessThanOrEqualTo((byte)5);
         }
 
     }

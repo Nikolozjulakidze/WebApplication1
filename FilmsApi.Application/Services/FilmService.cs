@@ -24,7 +24,7 @@ public class FilmService:IFilmService
     {
         var film = _filmRepository.GetFilmById(id);
 
-        return new FilmDto(film);   
+        return film == null ? null : new FilmDto(film);
     }
 
     public FilmDto? CreateFilm(CreateOrUpdateFilmDto film)
